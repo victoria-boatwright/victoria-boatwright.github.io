@@ -11,4 +11,24 @@ I am a fourth-year PhD Candidate in Physical Oceanography (PO) at Scripps Instit
 
 Outside of deploying our moorings in the estuary, winching CTD rosettes down steep continental shelves, and debugging ROMS code, I work to engage local managers and environmental organizations with my work. Please reach out if you have questions about the local estuaries in the San Diego region! 
 
-Currently, the best way to reach me is by connecting with me via [LinkedIn](https://www.linkedin.com/in/victoria-boatwright/) or reaching me via [e-mail](vboatwright@ucsd.edu). More to come on this site soon!
+Below I've included some recent updates & highlights: 
+
+**12/2026** Submitted our work on physical, biogeochemical, and morphological storm impacts in Los Penasquitos Lagoon to _Estuaries and Coasts_! 
+
+**9/2026** 3-day SD TIDE summer campaign with Aurora C to collect water samples at tidal timescales from the Tijuana River Estuary outflow! 
+
+**8/2026** East Coast tour: I presented my work at Brown University, Woods Hole Institution of Oceanography's Coastal Ocean Fluid Dynamics Laboratory seminar, and at the Physics for Estuaries & Coastal Seas (PECS) meeting in Portland, ME! 
+
+**11/2025** Attended the UNFCCC COP30 in Belem, Brazil and organized a session in the Ocean Pavilion "Science that Serves the Shores: Pathways for Resilient Coastal Management" with co-speakers Agata Piffer Braga (SIO), OUSSOU LIO Appolinaire A. Akôyi (Benin), and Rahman Adi Pradana (Indonesia). 
+
+**11/2025** I presented results of my first chapter on the physical & biogeochemical storm response in Los Penasquitos at the Coastal & Estuarine Research Federation (CERF) Biennial meeting in Richmond, VA!
+
+**05/2025** Gave a talk as part of late shift [2025 Climate & Weather Livestream](https://wclivestream.com/)
+
+**04/2025** Attended the California Estuarine Research Society 2025 meeting in Costa Mesa, CA! 
+
+**02/2025** Went to sea for 11 days as the co-lead of Physical Oceanography Ops on R/V Sally Ride with Chief Scientist Grace Cawley to understand bottom-up trophic dynamics in the Santa Lucia Escarpment in the newly designated [Chumash Heritage National Marine Sanctuary](https://sanctuaries.noaa.gov/chumash-heritage/)! 
+
+
+
+
